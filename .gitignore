@@ -1,0 +1,21 @@
+# Local field data and exports (local-first)
+notes/
+data/
+exports/
+*.local.md
+*.local.csv
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (plain node tests, no dependencies expected)
+node_modules/
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.log
+.cache/
